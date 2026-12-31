@@ -15,11 +15,11 @@
 
 {{ d.bio.en | escape }} {{ d.research.en | escape }}
 
-{% if d.publications.size > 0 -%}
+{% if selected.size > 0 -%}
 ## 代表论文 · Selected Publications
 
 {% assign has_equal = false -%}
-{% for p in d.publications limit: 5 -%}
+{% for p in selected limit: 5 -%}
 {% assign link = p.url -%}
 {% if p.doi and p.doi != empty -%}
   {% assign link = p.doi | prepend: 'https://doi.org/' -%}

@@ -1,11 +1,10 @@
 {% assign lb = '{' %}{% assign rb = '}' %}{% assign has_equal = false %}
-{% assign has_figure = false %}
-{% assign years = d.publications | map: 'year' | uniq | sort | reverse %}
+{% assign years = selected | map: 'year' | uniq | sort | reverse %}
 {% for year in years %}
 <div class="year-group">
   <h3 class="year" id="year-{{ year | escape }}">{{ year | escape }}</h3>
   <div class="year-papers">
-  {% for p in d.publications %}
+  {% for p in selected %}
   {% if p.year == year %}
   {% assign link = p.url %}
   {% if p.doi and p.doi != empty %}{% assign link = p.doi | prepend: 'https://doi.org/' %}{% endif %}
@@ -13,12 +12,7 @@
   {% if equal > 0 %}{% assign has_equal = true %}{% endif %}
   {% capture cite %}{% include entry.txt %}{% endcapture %}
   <article class="paper{% unless p.image %} text-only{% endunless %}" id="paper-{{ p.id | escape }}">
-    {% if p.image %}
-    {% assign has_figure = true %}
-    <a class="figure" href="{{ base }}{{ p.image | escape }}" aria-label="{% if lang == 'zh' %}查看方法示意图{% else %}View schematic{% endif %} · {{ p.title | remove: lb | remove: rb | escape }}">
-      <img width="300" height="196" src="{{ base }}{{ p.image | escape }}" alt="">
-    </a>
-    {% endif %}
+    {% if p.image %}{% include figure.html %}{% endif %}
     <div class="description">
       <h4 lang="en"><a href="{{ link | escape }}">{{ p.title | remove: lb | remove: rb | escape }}</a></h4>
       <p class="authors" lang="en">

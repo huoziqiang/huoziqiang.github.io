@@ -2,4 +2,4 @@
 layout: none
 paper: terrain
 ---
-{% assign p = site.data.academic.publications | where: 'id', page.paper | first %}{% if p %}{% include entry.txt %}{% endif %}
+{% include selection.txt %}{% assign p = selected | where: 'id', page.paper | first %}{% if p %}{% include entry.txt %}{% endif %}

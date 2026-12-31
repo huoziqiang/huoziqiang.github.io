@@ -65,3 +65,18 @@ for (const button of document.querySelectorAll('.cite')) {
     handle = setTimeout(() => {label.textContent = english ? 'Copy' : '复制';},2500);
   });
 }
+
+// The image remains a direct link without JavaScript or native dialog support.
+for (const thumbnail of document.querySelectorAll('a[data-viewer]')) {
+  const viewer = document.getElementById(thumbnail.dataset.viewer);
+  if (!viewer || typeof viewer.showModal !== 'function') continue;
+  thumbnail.setAttribute('aria-haspopup', 'dialog');
+  thumbnail.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    viewer.showModal();
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+}

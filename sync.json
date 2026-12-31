@@ -1,9 +1,9 @@
 ---
 layout: none
 ---
-{% capture profile %}{% include profile.md %}{% endcapture %}{% capture bib %}{% include bibliography.txt %}{% endcapture %}{
+{% include selection.txt %}{% capture profile %}{% include profile.md %}{% endcapture %}{% capture bib %}{% include bibliography.txt %}{% endcapture %}{
   "schema": 1,
-  "count": {{ site.data.academic.publications | size }},
+  "count": {{ selected | size }},
   "readme": {{ profile | strip | jsonify }},
   "bibtex": {{ bib | strip | jsonify }}
 }

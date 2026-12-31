@@ -1,0 +1,7 @@
+{% assign selected = site.data.academic.publications | slice: 0, 0 -%}
+{% for entry in site.data.academic.publications -%}
+  {% assign journal = entry.journal | strip | downcase -%}
+  {% unless journal == 'scientific reports' -%}
+    {% assign selected = selected | push: entry -%}
+  {% endunless -%}
+{% endfor -%}

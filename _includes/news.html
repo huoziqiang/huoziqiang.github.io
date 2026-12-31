@@ -2,7 +2,8 @@
 {% for item in ordered %}
   {% assign link = item.url %}
   {% if item.paper %}
-    {% assign ref = d.publications | where: 'id', item.paper | first %}
+    {% assign ref = selected | where: 'id', item.paper | first %}
+    {% unless ref %}{% continue %}{% endunless %}
     {% assign link = ref.url %}
     {% if ref.doi and ref.doi != empty %}{% assign link = ref.doi | prepend: 'https://doi.org/' %}{% endif %}
   {% elsif item.project %}

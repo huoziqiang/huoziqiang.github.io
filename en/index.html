@@ -18,8 +18,8 @@ lang: en
 <link rel="alternate" hreflang="en" href="https://huoziqiang.github.io/en/">
 <link rel="alternate" hreflang="x-default" href="https://huoziqiang.github.io/">
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
-<link rel="stylesheet" href="../assets/site.css?v=3">
-<script src="../assets/site.js?v=2" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=4">
+<script src="../assets/site.js?v=4" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ d.name.en | jsonify }},"alternateName":{{ d.name.zh | jsonify }},"url":"https://huoziqiang.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":{{ d.university.en | jsonify }} },"sameAs":[{{ d.links.orcid | jsonify }},{{ d.links.dblp | jsonify }},{{ d.links.github | jsonify }}]}</script>
 </head>
 <body id="top">
@@ -39,6 +39,7 @@ lang: en
   <div class="links"><a href="{{ d.links.github | escape }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.6.1.8-.3.8-.6v-2.2c-3.3.8-4-1.4-4-1.4-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1 0-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.1 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.1v3.1c0 .3.2.7.8.6A11.4 11.4 0 0 0 12 .8Z"/></svg>GitHub</a><a href="{{ d.links.orcid | escape }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.4"/><circle cx="7.6" cy="7.1" r=".95" fill="currentColor" stroke="none"/><path d="M7.6 10v6.5M11 8h2.2a4.3 4.3 0 0 1 0 8.6H11Z"/></svg>ORCID</a><a href="{{ d.links.dblp | escape }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15M5 9l4 1M15 10l4-1"/></svg>DBLP</a><a href="{{ d.links.lab | escape }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8M10 3v7L3.8 19a1.5 1.5 0 0 0 1.3 2.2H19a1.5 1.5 0 0 0 1.2-2.2L14 10V3M7 15h10"/></svg>IntelliLab</a></div>
 </aside>
 <main>
+{% include selection.txt %}
 <section id="about" aria-labelledby="about-title">
   <div class="section-head"><h2 id="about-title">About Me</h2></div>
   <p>{{ d.bio[lang] | escape }}{% if d.education[lang] %} {{ d.education[lang] | escape }}{% endif %}</p>
@@ -55,7 +56,7 @@ lang: en
   <div class="papers">
   {% include papers.html %}
   </div>
-  <p class="note">{% if has_equal %}<sup>†</sup> Equal contribution{% if has_figure %} · {% endif %}{% endif %}{% if has_figure %}Figures illustrate the methods{% endif %}</p>
+  {% if has_equal %}<p class="note"><sup>†</sup> Equal contribution</p>{% endif %}
 </section>
 <section id="projects" aria-labelledby="projects-title">
   <div class="section-head"><h2 id="projects-title">Open Source</h2></div>

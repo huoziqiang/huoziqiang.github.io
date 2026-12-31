@@ -56,12 +56,6 @@
       "paper": "terrain",
       "zh": "关于[地形感知的 DEM 超分辨率重建]的论文发表于 *IEEE JSTARS*。",
       "en": "Our paper on [terrain-aware DEM super-resolution] appeared in *IEEE JSTARS*."
-    },
-    {
-      "date": "2024-09",
-      "paper": "federated",
-      "zh": "[基于联邦学习的全球 DEM 插值]论文发表于 *Scientific Reports*。",
-      "en": "Our [federated approach to DEM interpolation] appeared in *Scientific Reports*."
     }
   ],
   "publications": [
@@ -84,7 +78,17 @@
       "volume": "19",
       "pages": "12480--12493",
       "doi": "10.1109/JSTARS.2026.3680214",
-      "image": "assets/interpolation.svg"
+      "image": "assets/figures/dem-diffusion-fig3.jpg",
+      "figure": {
+        "number": 3,
+        "width": 3214,
+        "height": 2514,
+        "zh": "DEM 插值模型的训练与推理流程",
+        "en": "Training and inference for DEM interpolation",
+        "credit": "© 2026 The Authors",
+        "license": "CC BY-NC-ND 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
     },
     {
       "id": "joint",
@@ -102,7 +106,15 @@
       "volume": "657",
       "pages": "131181",
       "doi": "10.1016/j.neucom.2025.131181",
-      "image": "assets/joint.svg"
+      "image": "assets/figures/t2-cgan-fig2.jpg",
+      "figure": {
+        "number": 2,
+        "width": 1040,
+        "height": 535,
+        "zh": "T2-cGAN 的生成器与双判别器",
+        "en": "T2-cGAN generator and two discriminators",
+        "credit": "© 2025 Elsevier B.V."
+      }
     },
     {
       "id": "terrain",
@@ -121,29 +133,17 @@
       "volume": "18",
       "pages": "9593--9604",
       "doi": "10.1109/JSTARS.2025.3547364",
-      "image": "assets/terrain.svg"
-    },
-    {
-      "id": "federated",
-      "key": "Huo2024Federated",
-      "title": "Spatial interpolation of global {DEM} using federated deep learning",
-      "authors": [
-        "Huo, Ziqiang",
-        "Wen, Jiabao",
-        "Li, Zhengjian",
-        "Chen, Desheng",
-        "Xi, Meng",
-        "Li, Yang",
-        "Yang, Jiachen"
-      ],
-      "equal": 2,
-      "journal": "Scientific Reports",
-      "year": 2024,
-      "volume": "14",
-      "pages": "22089",
-      "doi": "10.1038/s41598-024-72807-z",
-      "image": "assets/federated.svg",
-      "pdf": "https://www.nature.com/articles/s41598-024-72807-z.pdf"
+      "image": "assets/figures/d-resdcn-fig2.jpg",
+      "figure": {
+        "number": 2,
+        "width": 4000,
+        "height": 1723,
+        "zh": "D-ResDCN 网络结构",
+        "en": "D-ResDCN network architecture",
+        "credit": "© 2025 The Authors",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
     }
   ],
   "projects": [

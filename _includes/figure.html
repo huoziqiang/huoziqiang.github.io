@@ -1,0 +1,20 @@
+{% assign fig = p.figure %}
+{% capture figure_label %}{% if lang == 'zh' %}图{% else %}Fig.{% endif %} {{ fig.number | escape }}{% endcapture %}
+{% assign figure_name = fig[lang] | default: p.title | remove: lb | remove: rb | escape %}
+<a class="figure" href="{{ base }}{{ p.image | escape }}" data-viewer="view-{{ p.id | escape }}" aria-label="{% if lang == 'zh' %}放大查看{% else %}Enlarge{% endif %} {{ figure_label }} · {{ figure_name }}">
+  <img {% if fig.width and fig.height %}width="{{ fig.width }}" height="{{ fig.height }}" {% endif %}src="{{ base }}{{ p.image | escape }}" alt="{{ figure_name }}" decoding="async">
+  <span>{% if fig.number %}{{ figure_label }}{% elsif lang == 'zh' %}查看原图{% else %}View figure{% endif %}<svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"><path d="M9 2h5v5M14 2 9 7M2 9v5h5M2 14l5-5"/></svg></span>
+</a>
+<dialog id="view-{{ p.id | escape }}" class="viewer" aria-labelledby="caption-{{ p.id | escape }}">
+  <div class="viewer-bar">
+    <strong id="caption-{{ p.id | escape }}">{% if fig.number %}{{ figure_label }} · {% endif %}{{ figure_name }}</strong>
+    <form method="dialog"><button type="submit" aria-label="{% if lang == 'zh' %}关闭{% else %}Close{% endif %}" autofocus>×</button></form>
+  </div>
+  <a class="original" href="{{ base }}{{ p.image | escape }}" target="_blank" rel="noopener"><img src="{{ base }}{{ p.image | escape }}" alt="{{ figure_name }}"></a>
+  <div class="credit">
+    <a href="{{ link | escape }}">{% if fig.number %}{{ p.authors | first | split: ',' | first | escape }}{% if p.authors.size > 1 %} et al.{% endif %}, {% endif %}{{ p.short | default: p.journal | escape }} ({{ p.year }})</a>
+    {% if fig.credit %}<span>{{ fig.credit | escape }}</span>{% endif %}
+    {% if fig.license_url %}<a href="{{ fig.license_url | escape }}">{{ fig.license | escape }}</a>{% endif %}
+    <a href="{{ base }}{{ p.image | escape }}" target="_blank" rel="noopener">{% if lang == 'zh' %}打开原图{% else %}Full resolution{% endif %} ↗</a>
+  </div>
+</dialog>
