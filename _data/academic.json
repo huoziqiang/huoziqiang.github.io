@@ -25,19 +25,19 @@
     "en": "I teach in the Department of Computer Science at Hebei Normal University."
   },
   "research": {
-    "zh": "我的研究方向是数字高程模型（DEM）的空间插值与超分辨率重建。",
-    "en": "My research focuses on spatial interpolation and super-resolution of digital elevation models (DEMs)."
+    "zh": "我主要研究遥感影像处理与地形重建。",
+    "en": "I study remote sensing and terrain reconstruction."
   },
   "details": {
-    "zh": "当高程采样点稀疏或分布不均时，山脊和沟谷的形态很容易丢失。我研究如何结合地形特征与遥感影像，在补全缺失高程的同时，保留这些地貌细节。",
-    "en": "Sparse or uneven elevation measurements can obscure the shape of ridges and valleys. I study how terrain features and remote sensing imagery can help reconstruct missing elevations while preserving those details."
+    "zh": "针对数字高程模型（DEM）的空间插值与超分辨率重建，我关注如何结合遥感影像与稀疏的高程观测，保留山脊和沟谷的形态。",
+    "en": "My work on spatial interpolation and super-resolution of digital elevation models (DEMs) combines sparse elevation measurements with remote sensing imagery to preserve the shape of ridges and valleys."
   },
   "news": [
     {
       "date": "2026-11",
       "project": "TMRF-Net",
-      "zh": "发布 [TMRF-Net] 代码，利用合成孔径雷达影像引导 DEM 超分辨率重建。",
-      "en": "Released [TMRF-Net] for SAR-guided DEM super-resolution."
+      "zh": "开源 [TMRF-Net]，利用双极化 SAR 影像实现 DEM 的 4 倍超分辨率重建。",
+      "en": "Released [TMRF-Net] for SAR-guided 4× DEM super-resolution."
     },
     {
       "date": "2026-04",
@@ -50,6 +50,18 @@
       "paper": "joint",
       "zh": "[T2-cGAN] 论文收录于 *Neurocomputing* 第 657 卷。",
       "en": "[T2-cGAN] appeared in volume 657 of *Neurocomputing*."
+    },
+    {
+      "date": "2025-03",
+      "paper": "terrain",
+      "zh": "关于[地形感知的 DEM 超分辨率重建]的论文发表于 *IEEE JSTARS*。",
+      "en": "Our paper on [terrain-aware DEM super-resolution] appeared in *IEEE JSTARS*."
+    },
+    {
+      "date": "2024-09",
+      "paper": "federated",
+      "zh": "[基于联邦学习的全球 DEM 插值]论文发表于 *Scientific Reports*。",
+      "en": "Our [federated approach to DEM interpolation] appeared in *Scientific Reports*."
     }
   ],
   "publications": [
@@ -138,8 +150,8 @@
     {
       "name": "TMRF-Net",
       "url": "https://github.com/huoziqiang/TMRF-Net",
-      "zh": "将双极化合成孔径雷达（SAR）影像与低分辨率高程数据融合，实现 DEM 的 4 倍超分辨率重建。仓库提供模型实现、训练配置和验证脚本。",
-      "en": "TMRF-Net combines dual-polarization synthetic aperture radar (SAR) imagery with low-resolution elevation data for 4× DEM super-resolution. The repository includes the model, training configuration and validation code.",
+      "zh": "TMRF-Net 融合双极化合成孔径雷达（SAR）影像和低分辨率高程数据，利用地形特征实现 DEM 的 4 倍超分辨率重建。",
+      "en": "TMRF-Net uses terrain features and dual-polarization synthetic aperture radar (SAR) imagery to reconstruct a DEM at four times the input resolution.",
       "links": [
         {
           "zh": "模型实现",
@@ -153,10 +165,19 @@
         },
         {
           "zh": "训练与验证",
-          "en": "Training and validation",
+          "en": "Training & validation",
           "url": "https://github.com/huoziqiang/TMRF-Net/blob/main/train.py"
         }
       ]
     }
-  ]
+  ],
+  "department": {
+    "zh": "计算机科学系",
+    "en": "Department of Computer Science"
+  },
+  "education": {
+    "zh": "我先后于 2018 年和 2021 年获天津大学电子信息工程学士和硕士学位。",
+    "en": "I earned my B.S. (2018) and M.S. (2021) in Electronic and Information Engineering at Tianjin University."
+  },
+  "services": []
 }

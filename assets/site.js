@@ -5,7 +5,7 @@ const alternate = language.getAttribute('href');
 const english = document.documentElement.lang === 'en';
 
 function updateNav() {
-  const offset = document.querySelector('.mast').offsetHeight + 72;
+  const offset = document.querySelector('.mast').offsetHeight + 44;
   let active = sections[0];
   for (const section of sections) {
     if (section.getBoundingClientRect().top <= offset) active = section;
@@ -15,7 +15,10 @@ function updateNav() {
     if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
   }
-  language.href = alternate + (active === sections[0] ? '' : '#' + active.id);
+  const target = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+  const inView = target && target.getBoundingClientRect().top >= 0 && target.getBoundingClientRect().top < innerHeight;
+  const anchor = inView && target.id !== 'top' ? target : active;
+  language.href = alternate + (anchor === sections[0] ? '' : '#' + anchor.id);
 }
 let pending = false;
 function refresh() {
@@ -27,6 +30,7 @@ function refresh() {
 window.addEventListener('scroll', refresh, {passive: true});
 window.addEventListener('resize', refresh);
 window.addEventListener('pageshow', refresh);
+window.addEventListener('hashchange', refresh);
 updateNav();
 
 for (const button of document.querySelectorAll('.cite')) {

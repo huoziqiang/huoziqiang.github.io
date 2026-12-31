@@ -1,6 +1,6 @@
 # 维护学术主页
 
-日常更新只需编辑 [学术资料](https://github.com/huoziqiang/huoziqiang.github.io/edit/main/_data/academic.json)，提交到 main。个人简介、研究方向、动态和项目分别填写 zh、en 两种文字。details 是仅在网站展示的研究说明。
+日常更新只需编辑 [学术资料](https://github.com/huoziqiang/huoziqiang.github.io/edit/main/_data/academic.json)，提交到 main。个人简介、研究方向、动态和项目分别填写 zh、en 两种文字。education 和 details 是仅在网站展示的教育背景和研究说明。
 
 ## 增加论文
 
@@ -9,8 +9,14 @@
 - id 是唯一的英文短名，已发布的 id 保持不变。key 是可选的 BibTeX 标识，默认使用 id。
 - title、authors、journal、year 必填。每位作者按“姓, 名”填写。标题中可用花括号保护缩写的大小写。
 - doi 只填编号。没有 DOI 时用 url 填写原文的完整网址。
-- short、volume、pages、pdf、image、equal 均可省略。页码范围使用两个短横线，image 填相对网站根目录的路径，equal 表示前几位作者共同一作。
+- short、volume、pages、pdf、code、image、equal 均可省略。code 和 pdf 分别填对应论文的代码仓库和公开全文链接。页码范围使用两个短横线，image 填相对网站根目录的路径，equal 表示前几位作者共同一作。
 - news 是手工精选动态。日期用 YYYY-MM，paper 对应论文 id，project 对应项目 name，也可以直接用 url。方括号里的文字是链接。
+
+## 其他栏目
+
+- 网站按论文年份倒序分组，同一年按资料中的先后顺序展示。GitHub 个人主页使用资料中的前 5 条。
+- 教育背景来源为 [T2-cGAN 论文作者简介](https://www.sciencedirect.com/science/article/abs/pii/S0925231225018533)，院系见[学院教师名录](https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html)。
+- services 存放已确认的学术服务，数组为空时隐藏栏目和导航。每组填写 zh、en 两种职务名称，items 为会议或期刊记录的数组，每条填写 name，可附 years 和 url。
 
 ## 发布与检查
 

@@ -1,4 +1,5 @@
-{% for item in d.news %}
+{% assign ordered = d.news | sort: 'date' | reverse %}
+{% for item in ordered %}
   {% assign link = item.url %}
   {% if item.paper %}
     {% assign ref = d.publications | where: 'id', item.paper | first %}

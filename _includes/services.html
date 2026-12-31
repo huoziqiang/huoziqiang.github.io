@@ -1,0 +1,6 @@
+{% for group in d.services %}
+  <h3>{{ group[lang] | escape }}</h3>
+  <ul>{% for item in group.items %}
+    <li>{% if item.url %}<a href="{{ item.url | escape }}">{% endif %}{{ item.name | escape }}{% if item.url %}</a>{% endif %}{% if item.years %} ({{ item.years | escape }}){% endif %}</li>
+  {% endfor %}</ul>
+{% endfor %}
