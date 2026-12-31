@@ -1,0 +1,2 @@
+{% for p in site.data.academic.publications %}{% include entry.txt %}{% unless forloop.last %}
+{% endunless %}{% endfor -%}

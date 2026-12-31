@@ -1,0 +1,10 @@
+{% assign lb = '{' %}{% assign rb = '}' %}@article{{ lb }}{{ p.key | default: p.id }},
+  author  = {{ lb }}{{ p.authors | join: ' and ' }}{{ rb }},
+  title   = {{ lb }}{{ p.title }}{{ rb }},
+  journal = {{ lb }}{{ p.journal }}{{ rb }},
+  year    = {{ lb }}{{ p.year }}{{ rb }},
+{% if p.volume %}  volume  = {{ lb }}{{ p.volume }}{{ rb }},
+{% endif %}{% if p.pages %}  pages   = {{ lb }}{{ p.pages }}{{ rb }},
+{% endif %}{% if p.doi and p.doi != empty %}  doi     = {{ lb }}{{ p.doi }}{{ rb }}
+{% else %}  url     = {{ lb }}{{ p.url }}{{ rb }}
+{% endif %}}

@@ -1,0 +1,19 @@
+{% for item in d.news %}
+  {% assign link = item.url %}
+  {% if item.paper %}
+    {% assign ref = d.publications | where: 'id', item.paper | first %}
+    {% assign link = ref.url %}
+    {% if ref.doi and ref.doi != empty %}{% assign link = ref.doi | prepend: 'https://doi.org/' %}{% endif %}
+  {% elsif item.project %}
+    {% assign ref = d.projects | where: 'name', item.project | first %}
+    {% assign link = ref.url %}
+  {% endif %}
+  {% assign sentence = item[lang] | escape %}
+  {% if link %}
+    {% capture open_link %}<a href="{{ link | escape }}">{% endcapture %}
+    {% assign sentence = sentence | replace_first: '[', open_link | replace_first: ']', '</a>' %}
+  {% else %}
+    {% assign sentence = sentence | remove: '[' | remove: ']' %}
+  {% endif %}
+  <li><time datetime="{{ item.date | escape }}">{% if lang == 'zh' %}{{ item.date | replace: '-', '.' }}{% else %}{{ item.date | append: '-01' | date: '%b %Y' }}{% endif %}</time><span>{{ sentence | markdownify | strip | remove: '<p>' | remove: '</p>' }}</span></li>
+{% endfor %}

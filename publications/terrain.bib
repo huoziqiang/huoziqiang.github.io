@@ -1,9 +1,5 @@
-@article{Huo2025Terrain,
-  author  = {Huo, Ziqiang and Xi, Meng and He, Jingyi and Li, Zhengjian and Wen, Jiabao},
-  title   = {Random Undersampled Digital Elevation Model Super-Resolution Based on Terrain Feature-Aware Deep Learning Network},
-  journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
-  year    = {2025},
-  volume  = {18},
-  pages   = {9593--9604},
-  doi     = {10.1109/JSTARS.2025.3547364}
-}
+---
+layout: none
+paper: terrain
+---
+{% assign p = site.data.academic.publications | where: 'id', page.paper | first %}{% if p %}{% include entry.txt %}{% endif %}

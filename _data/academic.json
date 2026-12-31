@@ -1,0 +1,162 @@
+{
+  "name": {
+    "zh": "霍紫强",
+    "en": "Ziqiang Huo"
+  },
+  "university": {
+    "zh": "河北师范大学",
+    "en": "Hebei Normal University",
+    "url": "https://www.hebtu.edu.cn/"
+  },
+  "school": {
+    "zh": "计算机与网络空间安全学院",
+    "en": "School of Computer and Cyberspace Security",
+    "url": "https://it.hebtu.edu.cn/"
+  },
+  "links": {
+    "github": "https://github.com/huoziqiang",
+    "orcid": "https://orcid.org/0000-0003-0326-7870",
+    "dblp": "https://dblp.org/pid/283/6553.html",
+    "lab": "https://github.com/HEBNU-IntelliLab",
+    "faculty": "https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html"
+  },
+  "bio": {
+    "zh": "我在河北师范大学计算机科学系任教。",
+    "en": "I teach in the Department of Computer Science at Hebei Normal University."
+  },
+  "research": {
+    "zh": "我的研究方向是数字高程模型（DEM）的空间插值与超分辨率重建。",
+    "en": "My research focuses on spatial interpolation and super-resolution of digital elevation models (DEMs)."
+  },
+  "details": {
+    "zh": "当高程采样点稀疏或分布不均时，山脊和沟谷的形态很容易丢失。我研究如何结合地形特征与遥感影像，在补全缺失高程的同时，保留这些地貌细节。",
+    "en": "Sparse or uneven elevation measurements can obscure the shape of ridges and valleys. I study how terrain features and remote sensing imagery can help reconstruct missing elevations while preserving those details."
+  },
+  "news": [
+    {
+      "date": "2026-11",
+      "project": "TMRF-Net",
+      "zh": "发布 [TMRF-Net] 代码，利用合成孔径雷达影像引导 DEM 超分辨率重建。",
+      "en": "Released [TMRF-Net] for SAR-guided DEM super-resolution."
+    },
+    {
+      "date": "2026-04",
+      "paper": "interpolation",
+      "zh": "关于[扩散模型与 DEM 空间插值]的论文发表于 *IEEE JSTARS*。",
+      "en": "Our [paper on diffusion models for DEM interpolation] appeared in *IEEE JSTARS*."
+    },
+    {
+      "date": "2025-12",
+      "paper": "joint",
+      "zh": "[T2-cGAN] 论文收录于 *Neurocomputing* 第 657 卷。",
+      "en": "[T2-cGAN] appeared in volume 657 of *Neurocomputing*."
+    }
+  ],
+  "publications": [
+    {
+      "id": "interpolation",
+      "key": "Huo2026Diffusion",
+      "title": "Spatial Interpolation of {DEM} With Stochastic Differential Equations-Based Diffusion Model",
+      "authors": [
+        "Huo, Ziqiang",
+        "Li, Zhengjian",
+        "Chen, Desheng",
+        "Xi, Meng",
+        "He, Jingyi",
+        "Wen, Jiabao",
+        "Yang, Jiachen"
+      ],
+      "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "short": "IEEE JSTARS",
+      "year": 2026,
+      "volume": "19",
+      "pages": "12480--12493",
+      "doi": "10.1109/JSTARS.2026.3680214",
+      "image": "assets/interpolation.svg"
+    },
+    {
+      "id": "joint",
+      "key": "Huo2025T2cGAN",
+      "title": "{T2-cGAN}: A new modeling paradigm for joint {DEM} spatial interpolation and super-resolution reconstruction",
+      "authors": [
+        "Huo, Ziqiang",
+        "Wen, Jiabao",
+        "Chen, Desheng",
+        "Xi, Meng",
+        "Yang, Jiachen"
+      ],
+      "journal": "Neurocomputing",
+      "year": 2025,
+      "volume": "657",
+      "pages": "131181",
+      "doi": "10.1016/j.neucom.2025.131181",
+      "image": "assets/joint.svg"
+    },
+    {
+      "id": "terrain",
+      "key": "Huo2025Terrain",
+      "title": "Random Undersampled Digital Elevation Model Super-Resolution Based on Terrain Feature-Aware Deep Learning Network",
+      "authors": [
+        "Huo, Ziqiang",
+        "Xi, Meng",
+        "He, Jingyi",
+        "Li, Zhengjian",
+        "Wen, Jiabao"
+      ],
+      "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "short": "IEEE JSTARS",
+      "year": 2025,
+      "volume": "18",
+      "pages": "9593--9604",
+      "doi": "10.1109/JSTARS.2025.3547364",
+      "image": "assets/terrain.svg"
+    },
+    {
+      "id": "federated",
+      "key": "Huo2024Federated",
+      "title": "Spatial interpolation of global {DEM} using federated deep learning",
+      "authors": [
+        "Huo, Ziqiang",
+        "Wen, Jiabao",
+        "Li, Zhengjian",
+        "Chen, Desheng",
+        "Xi, Meng",
+        "Li, Yang",
+        "Yang, Jiachen"
+      ],
+      "equal": 2,
+      "journal": "Scientific Reports",
+      "year": 2024,
+      "volume": "14",
+      "pages": "22089",
+      "doi": "10.1038/s41598-024-72807-z",
+      "image": "assets/federated.svg",
+      "pdf": "https://www.nature.com/articles/s41598-024-72807-z.pdf"
+    }
+  ],
+  "projects": [
+    {
+      "name": "TMRF-Net",
+      "url": "https://github.com/huoziqiang/TMRF-Net",
+      "zh": "将双极化合成孔径雷达（SAR）影像与低分辨率高程数据融合，实现 DEM 的 4 倍超分辨率重建。仓库提供模型实现、训练配置和验证脚本。",
+      "en": "TMRF-Net combines dual-polarization synthetic aperture radar (SAR) imagery with low-resolution elevation data for 4× DEM super-resolution. The repository includes the model, training configuration and validation code.",
+      "links": [
+        {
+          "zh": "模型实现",
+          "en": "Model",
+          "url": "https://github.com/huoziqiang/TMRF-Net/blob/main/tmrf_net/model.py"
+        },
+        {
+          "zh": "训练配置",
+          "en": "Configuration",
+          "url": "https://github.com/huoziqiang/TMRF-Net/blob/main/configs/tmrf_x4.json"
+        },
+        {
+          "zh": "训练与验证",
+          "en": "Training and validation",
+          "url": "https://github.com/huoziqiang/TMRF-Net/blob/main/train.py"
+        }
+      ]
+    }
+  ]
+}
