@@ -9,7 +9,7 @@ lang: zh
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ d.name.zh | escape }} · {{ d.name.en | escape }} | {{ d.university.zh | escape }}</title>
-<meta name="description" content="{{ d.name[lang] | escape }} · {{ d.university[lang] | escape }} · {{ d.research[lang] | escape }}">
+<meta name="description" content="{{ d.bio[lang] | escape }}{{ d.education[lang] | escape }}">
 <meta name="author" content="{{ d.name.en | escape }}">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#10161d">
@@ -42,9 +42,8 @@ lang: zh
 {% include selection.txt %}
 <section id="about" aria-labelledby="about-title">
   <div class="section-head"><h2 id="about-title">个人简介</h2></div>
-  <p>{{ d.bio[lang] | escape }}{{ d.research[lang] | escape }}</p>
-  {% if d.details[lang] %}<p>{{ d.details[lang] | escape }}</p>{% endif %}
-  {% if d.education[lang] %}<p>{{ d.education[lang] | escape }}</p>{% endif %}
+  <p>{{ d.bio[lang] | escape }}</p>
+  {% if d.education[lang] or d.details[lang] %}<p>{{ d.education[lang] | escape }}{% if d.details[lang] %}{{ d.details[lang] | escape }}{% endif %}</p>{% endif %}
 </section>
 <section id="news" aria-labelledby="news-title">
   <div class="section-head"><h2 id="news-title">学术动态</h2></div>

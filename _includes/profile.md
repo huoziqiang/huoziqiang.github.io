@@ -11,9 +11,9 @@
   <a href="{{ d.links.faculty | escape }}">教师名录</a>
 </p>
 
-{{ d.bio.zh | escape }}{{ d.research.zh | escape }}
+{{ d.bio.zh | escape }}
 
-{{ d.bio.en | escape }} {{ d.research.en | escape }}
+{{ d.bio.en | escape }}
 
 {% if selected.size > 0 -%}
 ## 代表论文 · Selected Publications

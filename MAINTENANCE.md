@@ -1,6 +1,6 @@
 # 维护学术主页
 
-日常更新只需编辑 [学术资料](https://github.com/huoziqiang/huoziqiang.github.io/edit/main/_data/academic.json)，提交到 main。个人简介、研究方向、动态和项目分别填写 zh、en 两种文字。education 和 details 是仅在网站展示的教育背景和研究说明。
+日常更新只需编辑 [学术资料](https://github.com/huoziqiang/huoziqiang.github.io/edit/main/_data/academic.json)，提交到 main。个人简介、动态和项目分别填写 zh、en 两种文字。bio 为任职简介，显示在网站与 GitHub 个人主页。education 和 details 分别为教育背景和博士论文说明，仅在网站展示。
 
 ## 增加论文
 
