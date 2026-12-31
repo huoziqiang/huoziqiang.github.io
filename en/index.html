@@ -42,8 +42,9 @@ lang: en
 {% include selection.txt %}
 <section id="about" aria-labelledby="about-title">
   <div class="section-head"><h2 id="about-title">About Me</h2></div>
-  <p>{{ d.bio[lang] | escape }}{% if d.education[lang] %} {{ d.education[lang] | escape }}{% endif %}</p>
-  <p><strong>{{ d.research[lang] | escape }}</strong>{% if d.details[lang] %} {{ d.details[lang] | escape }}{% endif %}</p>
+  <p>{{ d.bio[lang] | escape }} {{ d.research[lang] | escape }}</p>
+  {% if d.details[lang] %}<p>{{ d.details[lang] | escape }}</p>{% endif %}
+  {% if d.education[lang] %}<p>{{ d.education[lang] | escape }}</p>{% endif %}
 </section>
 <section id="news" aria-labelledby="news-title">
   <div class="section-head"><h2 id="news-title">News</h2></div>

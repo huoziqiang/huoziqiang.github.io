@@ -21,16 +21,16 @@
     "faculty": "https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html"
   },
   "bio": {
-    "zh": "我在河北师范大学计算机科学系任教，2026 年博士毕业于天津大学通信工程专业。",
-    "en": "I teach in the Department of Computer Science at Hebei Normal University. I completed my doctorate in Communication Engineering at Tianjin University in 2026."
+    "zh": "我在河北师范大学计算机科学系任教，",
+    "en": "I teach in the Department of Computer Science at Hebei Normal University."
   },
   "research": {
-    "zh": "我主要研究图像修复、超分辨率重建和图像质量评价。",
-    "en": "My research focuses on image inpainting, super-resolution, and image quality assessment."
+    "zh": "主要研究图像修复、超分辨率重建和图像质量评价。",
+    "en": "I work on image inpainting, super-resolution, and image quality assessment."
   },
   "details": {
-    "zh": "硕士期间，我研究如何从分布式光纤传感信号中识别入侵扰动。博士期间，我利用深度学习重建数字高程模型（DEM），从稀疏或低分辨率的高程数据中恢复山脊和沟谷的细节。",
-    "en": "My master’s research explored how to detect intrusions using distributed fiber-optic sensing. For my doctoral research, I used deep learning to reconstruct digital elevation models (DEMs) from sparse or low-resolution measurements, with particular attention to the shapes of ridges and valleys."
+    "zh": "如果只知道零散测点的海拔，能否还原山脊的走向和沟谷的起伏？这个问题贯穿了我的博士研究。现在，我尝试将遥感影像与高程观测结合起来，用深度学习重建更精细的数字高程模型（DEM）。",
+    "en": "Can we trace a ridgeline or map the contours of a valley from scattered elevation measurements? That question shaped my doctoral research. I now use deep learning to combine elevation measurements with remote sensing imagery to reconstruct digital elevation models (DEMs) in finer detail."
   },
   "news": [
     {
@@ -176,8 +176,8 @@
     "en": "Department of Computer Science"
   },
   "education": {
-    "zh": "此前，我于 2018 年在河北工业大学获得通信工程学士学位，2021 年在天津大学获得电子与通信工程硕士学位。",
-    "en": "I earned a bachelor’s degree in Communication Engineering from Hebei University of Technology in 2018 and a master’s degree in Electronics and Communication Engineering from Tianjin University in 2021."
+    "zh": "我本科在河北工业大学学习通信工程，2018 年毕业后到天津大学深造，先后获得电子与通信工程硕士学位（2021 年）和通信工程博士学位（2026 年）。这期间，我的研究从分布式光纤传感中的入侵扰动识别逐渐转向了地形重建。",
+    "en": "I studied Communication Engineering at Hebei University of Technology, graduating in 2018. At Tianjin University, I earned a master’s degree in Electronics and Communication Engineering in 2021 and a doctorate in Communication Engineering in 2026. Along the way, my research shifted from detecting intrusions with distributed fiber-optic sensors to reconstructing terrain."
   },
   "services": []
 }
