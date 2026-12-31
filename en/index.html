@@ -11,13 +11,14 @@ lang: en
 <title>{{ d.name.en | escape }} · {{ d.name.zh | escape }} | {{ d.university.en | escape }}</title>
 <meta name="description" content="{{ d.name[lang] | escape }} · {{ d.university[lang] | escape }} · {{ d.research[lang] | escape }}">
 <meta name="author" content="{{ d.name.en | escape }}">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#10161d">
 <link rel="canonical" href="https://huoziqiang.github.io/en/">
 <link rel="alternate" hreflang="zh-CN" href="https://huoziqiang.github.io/">
 <link rel="alternate" hreflang="en" href="https://huoziqiang.github.io/en/">
 <link rel="alternate" hreflang="x-default" href="https://huoziqiang.github.io/">
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
-<link rel="stylesheet" href="../assets/site.css?v=2">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 <script src="../assets/site.js?v=2" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ d.name.en | jsonify }},"alternateName":{{ d.name.zh | jsonify }},"url":"https://huoziqiang.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":{{ d.university.en | jsonify }} },"sameAs":[{{ d.links.orcid | jsonify }},{{ d.links.dblp | jsonify }},{{ d.links.github | jsonify }}]}</script>
 </head>
