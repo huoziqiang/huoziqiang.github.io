@@ -22,6 +22,6 @@
 
 ## 发布与检查
 
-GitHub Pages 构建[中文主页](https://huoziqiang.github.io/)和[英文主页](https://huoziqiang.github.io/en/)，并生成引用文件。检查 [Pages 发布状态](https://github.com/huoziqiang/huoziqiang.github.io/actions) 后，可在[个人主页同步任务](https://github.com/huoziqiang/huoziqiang/actions/workflows/sync.yml)点击 Run workflow 手动更新，也可等待定时检查。
+GitHub Pages 默认发布[英文主页](https://huoziqiang.github.io/)，右上角可切换到[中文主页](https://huoziqiang.github.io/zh/)。原有的 [/en/](https://huoziqiang.github.io/en/) 链接仍显示同一份英文内容。检查 [Pages 发布状态](https://github.com/huoziqiang/huoziqiang.github.io/actions) 后，可在[个人主页同步任务](https://github.com/huoziqiang/huoziqiang/actions/workflows/sync.yml)点击 Run workflow 手动更新，也可等待定时检查。
 
 GitHub 个人主页展示前 5 篇论文，引用文件收录全部展示的论文。请将自定义内容放在 README 的 academic:start 和 academic:end 标记之外。若 GitHub 因仓库长期无活动停用定时任务，可在同步任务页点击 Enable workflow 重新启用。
