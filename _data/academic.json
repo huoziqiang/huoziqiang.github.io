@@ -21,16 +21,16 @@
     "faculty": "https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html"
   },
   "bio": {
-    "zh": "我在河北师范大学计算机科学系任教。",
-    "en": "I teach in the Department of Computer Science at Hebei Normal University."
+    "zh": "我在河北师范大学计算机科学系任教，2026 年博士毕业于天津大学通信工程专业。",
+    "en": "I teach in the Department of Computer Science at Hebei Normal University. I completed my doctorate in Communication Engineering at Tianjin University in 2026."
   },
   "research": {
-    "zh": "我主要研究遥感影像处理与地形重建。",
-    "en": "I study remote sensing and terrain reconstruction."
+    "zh": "我主要研究图像修复、超分辨率重建和图像质量评价。",
+    "en": "My research focuses on image inpainting, super-resolution, and image quality assessment."
   },
   "details": {
-    "zh": "针对数字高程模型（DEM）的空间插值与超分辨率重建，我关注如何结合遥感影像与稀疏的高程观测，保留山脊和沟谷的形态。",
-    "en": "My work on spatial interpolation and super-resolution of digital elevation models (DEMs) combines sparse elevation measurements with remote sensing imagery to preserve the shape of ridges and valleys."
+    "zh": "硕士期间，我研究如何从分布式光纤传感信号中识别入侵扰动。博士期间，我利用深度学习重建数字高程模型（DEM），从稀疏或低分辨率的高程数据中恢复山脊和沟谷的细节。",
+    "en": "My master’s research explored how to detect intrusions using distributed fiber-optic sensing. For my doctoral research, I used deep learning to reconstruct digital elevation models (DEMs) from sparse or low-resolution measurements, with particular attention to the shapes of ridges and valleys."
   },
   "news": [
     {
@@ -176,8 +176,8 @@
     "en": "Department of Computer Science"
   },
   "education": {
-    "zh": "我先后于 2018 年和 2021 年获天津大学电子信息工程学士和硕士学位。",
-    "en": "I earned my B.S. (2018) and M.S. (2021) in Electronic and Information Engineering at Tianjin University."
+    "zh": "此前，我于 2018 年在河北工业大学获得通信工程学士学位，2021 年在天津大学获得电子与通信工程硕士学位。",
+    "en": "I earned a bachelor’s degree in Communication Engineering from Hebei University of Technology in 2018 and a master’s degree in Electronics and Communication Engineering from Tianjin University in 2021."
   },
   "services": []
 }

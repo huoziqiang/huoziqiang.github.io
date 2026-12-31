@@ -17,7 +17,7 @@
 ## 其他栏目
 
 - 网站按论文年份倒序分组，同一年按资料中的先后顺序展示。GitHub 个人主页使用资料中的前 5 条。
-- 教育背景来源为 [T2-cGAN 论文作者简介](https://www.sciencedirect.com/science/article/abs/pii/S0925231225018533)，院系见[学院教师名录](https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html)。
+- 教育经历以本人确认的履历为准，院系见[学院教师名录](https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html)。
 - services 存放已确认的学术服务，数组为空时隐藏栏目和导航。每组填写 zh、en 两种职务名称，items 为会议或期刊记录的数组，每条填写 name，可附 years 和 url。
 
 ## 发布与检查
