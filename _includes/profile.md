@@ -1,22 +1,21 @@
 {% assign lb = '{' %}{% assign rb = '}' %}{% assign d = site.data.academic -%}
 <p align="center">
-  <a href="https://huoziqiang.github.io/"><img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="{{ d.name.zh | escape }} · {{ d.name.en | escape }} — {{ d.university.zh | escape }} · {{ d.university.en | escape }}" width="100%"></a>
+  <a href="https://huoziqiang.github.io/"><img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="{{ d.name.en | escape }} ({{ d.name.zh | escape }}) — {{ d.university.en | escape }} · {{ d.university.zh | escape }}" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://huoziqiang.github.io/"><strong>学术主页</strong></a> ·
+  <a href="https://huoziqiang.github.io/"><strong>Academic Website</strong></a> ·
   <a href="{{ d.links.orcid | escape }}">ORCID</a> ·
   <a href="{{ d.links.dblp | escape }}">DBLP</a> ·
   <a href="{{ d.links.lab | escape }}">HEBNU-IntelliLab</a> ·
-  <a href="{{ d.links.faculty | escape }}">教师名录</a>
+  <a href="{{ d.links.faculty | escape }}">Faculty Directory</a> ·
+  <a href="https://huoziqiang.github.io/zh/" lang="zh-CN">中文主页</a>
 </p>
-
-{{ d.bio.zh | escape }}
 
 {{ d.bio.en | escape }}
 
 {% if selected.size > 0 -%}
-## 代表论文 · Selected Publications
+## Selected Publications
 
 {% assign has_equal = false -%}
 {% for p in selected limit: 5 -%}
@@ -36,16 +35,16 @@
 *{{ p.short | default: p.journal | escape }}*{% if p.volume %} {{ p.volume | escape }}{% endif %}{% if p.pages %}, {{ p.pages | replace: '--', '–' | replace: '-', '–' | escape }}{% endif %} ({{ p.year }})
 
 {% endfor -%}
-{% if has_equal %}<sup>†</sup> 共同第一作者 · Equal contribution　 {% endif %}[全部论文](https://huoziqiang.github.io/#publications) · [BibTeX 引用](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
+{% if has_equal %}<sup>†</sup> Equal contribution · {% endif %}[Publications and figures](https://huoziqiang.github.io/#publications) · [BibTeX](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
 {% endif -%}
 {% if d.projects.size > 0 %}
-## 研究代码 · Research Code
+## Open-Source Projects
 {% for p in d.projects %}
 **[{{ p.name | escape }}]({{ p.url | escape }})**
 
-{{ p.zh | escape }}
+{{ p.en | escape }}
 {% if p.links.size > 0 %}
-{% for item in p.links %}[{{ item.zh | escape }}]({{ item.url | escape }}){% unless forloop.last %} · {% endunless %}{% endfor %}
+{% for item in p.links %}[{{ item.en | escape }}]({{ item.url | escape }}){% unless forloop.last %} · {% endunless %}{% endfor %}
 {% endif -%}
 {% endfor -%}
 {% endif -%}
